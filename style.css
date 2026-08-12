@@ -1,0 +1,895 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+
+/* ================= NAVBAR ================= */
+
+header {
+    background: #fff8f3;
+}
+
+.navbar {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.hire-btn {
+    background: #ff6b00;
+    color: white !important;
+    padding: 12px 22px;
+    border-radius: 5px;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 600px;
+    background: #fff8f3;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 40px 8% 0;
+    overflow: hidden;
+}
+
+
+/* Left side */
+
+.hero-content {
+    width: 50%;
+}
+
+.hello {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 550px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Buttons */
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.download-btn,
+.contact-btn {
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.download-btn {
+    background: #ff6b00;
+    color: white;
+}
+
+.contact-btn {
+    color: #ff6b00;
+    border: 1px solid #ff6b00;
+}
+
+
+/* ================= IMAGE ================= */
+
+.hero-image {
+    width: 45%;
+    height: 500px;
+
+    position: relative;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 390px;
+    position: relative;
+    z-index: 5;
+}
+
+
+/* Background circles */
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 20px solid #ffe0c7;
+}
+
+.circle-1 {
+    width: 450px;
+    height: 450px;
+    bottom: -200px;
+}
+
+.circle-2 {
+    width: 350px;
+    height: 350px;
+    bottom: -150px;
+}
+
+.circle-3 {
+    width: 250px;
+    height: 250px;
+    bottom: -100px;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+    width: 70%;
+    margin: 70px auto;
+    padding: 60px;
+
+    text-align: center;
+
+    background: #fff8f3;
+    border-radius: 10px;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* ================= SKILLS ================= */
+
+.skills {
+    width: 85%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    padding: 20px 40px;
+    background: #fff8f3;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+/* ================= PROJECTS ================= */
+
+.projects {
+    width: 85%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.project-card {
+    width: 30%;
+    padding: 30px;
+    background: #fff8f3;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact {
+    text-align: center;
+    background: #fff8f3;
+    padding: 60px;
+    margin-top: 80px;
+}
+
+.contact p {
+    color: #666;
+    margin: 8px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #222;
+    color: white;
+    font-size: 13px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        width: 90%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 60px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        margin-top: 40px;
+    }
+
+    .hero-image img {
+        width: 300px;
+    }
+
+    .about {
+        width: 90%;
+        padding: 40px 25px;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
+
+/* ================= ABOUT ================= */
+
+.about {
+    width: 85%;
+    margin: 70px auto;
+    padding: 120px 80px;
+
+    background: #fff8f3;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about-description {
+    max-width: 760px;
+    margin: 0 auto;
+
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.about-info {
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-item span {
+    color: #666;
+    font-size: 16px;
+}
+
+.info-item strong {
+    color: #444;
+    font-size: 17px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .about {
+        width: 90%;
+        padding: 60px 25px;
+    }
+
+    .about-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+/* ================= WHAT I DO ================= */
+
+.what-i-do {
+    width: 85%;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.what-i-do h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* Description */
+
+.section-description {
+    width: 75%;
+    margin: 0 auto 45px;
+
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* Cards */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+
+/* Single Card */
+
+.skill-card {
+    width: 25%;
+    min-height: 345px;
+
+    padding: 28px 28px;
+
+    text-align: left;
+
+    background: #ffffff;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+
+/* Icons */
+
+.icons {
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 25px;
+}
+
+.icons img {
+    width: 35px;
+    height: 45px;
+
+    object-fit: contain;
+}
+
+
+/* Card Heading */
+
+.skill-card h3 {
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* Card Description */
+
+.skill-card p {
+    color: #666;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .what-i-do {
+        width: 90%;
+    }
+
+    .section-description {
+        width: 100%;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .skill-card {
+        width: 100%;
+    }
+}
+/* ================= RESUME ================= */
+
+.resume {
+    width: 75%;
+    margin: 80px auto;
+
+    text-align: center;
+}
+
+.resume > h2 {
+    font-size: 25px;
+    font-weight: 700;
+
+    margin-bottom: 55px;
+}
+
+
+/* Two Columns */
+
+.resume-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+    text-align: left;
+}
+
+
+/* Each Column */
+
+.resume-column {
+    width: 50%;
+}
+
+
+/* Column Heading */
+
+.column-title {
+    font-size: 17px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* Individual Resume Item */
+
+.resume-item {
+    padding-bottom: 18px;
+    margin-bottom: 15px;
+
+    border-bottom: 1px solid #d5d5d5;
+}
+
+
+/* Last item doesn't need border */
+
+.resume-item:last-child {
+    border-bottom: none;
+}
+
+
+/* Job / Degree Title */
+
+.resume-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+
+    margin-bottom: 6px;
+}
+
+
+/* University / Company */
+
+.resume-subtitle {
+    color: #666;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+
+/* Description */
+
+.resume-item p:last-child {
+    color: #666;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* Download CV Button */
+
+.resume-btn {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 10px 15px;
+
+    background: #ff6b00;
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 4px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .resume {
+        width: 90%;
+    }
+
+    .resume-container {
+        flex-direction: column;
+    }
+
+    .resume-column {
+        width: 100%;
+    }
+
+    .resume > h2 {
+        margin-bottom: 35px;
+    }
+}
+/* ================= MY AMAZING WORKS ================= */
+
+.works {
+    width: 85%;
+    max-width: 670px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.works h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+/* Gallery */
+
+.work-gallery {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    grid-template-rows: 150px 150px;
+
+    gap: 12px;
+}
+
+
+/* Images */
+
+.work-item {
+    overflow: hidden;
+}
+
+.work-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* Image positions */
+
+.work-1 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.work-2 {
+    grid-column: 2;
+    grid-row: 1 / 3;
+}
+
+.work-3 {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.work-4 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.work-5 {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+
+.work-6 {
+    grid-column: 3;
+    grid-row: 2;
+}
+
+/* ================= CONTACT FOOTER ================= */
+
+.contact-footer {
+    background: #fff8f3;
+
+    width: 100%;
+
+    padding: 100px 0 70px;
+}
+
+
+/* Main Container */
+
+.contact-container {
+    width: 75%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 80px;
+}
+
+
+/* ================= LEFT SIDE ================= */
+
+.contact-container {
+    width: 75%;
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.connect,
+.message {
+    width: 50%;
+}
+
+.connect h2,
+.message h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: left;
+    color:black
+}
+
+.connect p {
+    width: 330px;
+
+    color: #333;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+}
+
+.social-icons img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+    
+}
+
+
+/* ================= RIGHT SIDE ================= */
+
+.message {
+    width: 50%;
+}
+
+.message form {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* Input */
+
+.message input,
+.message textarea {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: white;
+
+    padding: 15px;
+
+    font-family: inherit;
+
+    font-size: 11px;
+}
+
+.message input {
+    height: 36px;
+}
+
+
+/* Message Box */
+
+.message textarea {
+    height: 98px;
+
+    resize: none;
+}
+
+
+/* Submit Button */
+
+.message button {
+    width: 82px;
+
+    padding: 10px 15px;
+
+    border: none;
+    border-radius: 3px;
+
+    background: #ff6b00;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        width: 90%;
+
+        flex-direction: column;
+
+        gap: 50px;
+    }
+
+    .connect,
+    .message {
+        width: 100%;
+    }
+
+    .connect p {
+        width: 100%;
+    }
+}
